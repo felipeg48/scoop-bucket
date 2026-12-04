@@ -1,16 +1,16 @@
 {
-    "version": "5.1.0",
+    "version": "5.2.0",
     "description": "Markdown into animated, fluid HTML slide decks, articles, guides and mind maps",
     "homepage": "https://github.com/felipeg48/simple-ideas",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/felipeg48/simple-ideas/releases/download/v5.1.0/si_v5.1.0_windows_amd64.exe#/si.exe",
-            "hash": "bb350f4799a9bdfc1c340c0049d4419f0a0821576499b02b7764f5645a28a08f"
+            "url": "https://github.com/felipeg48/simple-ideas/releases/download/v5.2.0/si_v5.2.0_windows_amd64.exe#/si.exe",
+            "hash": "1ed11744af43005276200ccfc0f72c36d52d2a9ba37e6862d8607bab58a15157"
         },
         "arm64": {
-            "url": "https://github.com/felipeg48/simple-ideas/releases/download/v5.1.0/si_v5.1.0_windows_arm64.exe#/si.exe",
-            "hash": "9229157af4d346d87062084787937ec94ee6aa37763450f69449f66cff0f2ae3"
+            "url": "https://github.com/felipeg48/simple-ideas/releases/download/v5.2.0/si_v5.2.0_windows_arm64.exe#/si.exe",
+            "hash": "e52d4d17ebd1dc93933cfce42ebecb4d63508c0a831e197b9347ec733e72bfb6"
         }
     },
     "bin": "si.exe",
